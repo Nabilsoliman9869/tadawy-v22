@@ -1,0 +1,40 @@
+2025-10-11 21:49:32,421 | INFO     | root                 | 🚀 بدء تشغيل النظام الطبي Tadawy
+2025-10-11 21:49:32,474 | INFO     | flet                 | Assets path configured: E:\full_tedawy_Proj -2025\assets
+2025-10-11 21:49:33,048 | INFO     | flet                 | Starting Flet web server on port 8750...
+2025-10-11 21:49:33,050 | INFO     | flet_web.fastapi     | Web renderer configured: WebRenderer.HTML
+2025-10-11 21:49:33,050 | INFO     | flet_web.fastapi     | Use color emoji: False
+2025-10-11 21:49:33,050 | INFO     | flet_web.fastapi     | Route URL strategy configured: path
+2025-10-11 21:49:33,112 | INFO     | flet_web.fastapi     | Starting up Flet App Manager
+2025-10-11 21:49:33,113 | INFO     | flet                 | App URL: http://0.0.0.0:8750
+2025-10-11 21:49:33,529 | INFO     | flet_web.fastapi     | Shutting down Flet App Manager
+2025-10-11 21:49:33,531 | INFO     | root                 | 🛑 إيقاف النظام الطبي Tadawy
+2025-10-11 22:33:55,642 | INFO     | root                 | 🚀 بدء تشغيل النظام الطبي Tadawy
+2025-10-11 22:33:55,694 | INFO     | flet                 | Assets path configured: E:\full_tedawy_Proj -2025\assets
+2025-10-11 22:33:56,216 | INFO     | flet                 | Starting Flet web server on port 8750...
+2025-10-11 22:33:56,218 | INFO     | flet_web.fastapi     | Web renderer configured: WebRenderer.HTML
+2025-10-11 22:33:56,218 | INFO     | flet_web.fastapi     | Use color emoji: False
+2025-10-11 22:33:56,218 | INFO     | flet_web.fastapi     | Route URL strategy configured: path
+2025-10-11 22:33:56,275 | INFO     | flet_web.fastapi     | Starting up Flet App Manager
+2025-10-11 22:33:56,276 | INFO     | flet                 | App URL: http://0.0.0.0:8750
+2025-10-11 22:33:56,652 | INFO     | flet_web.fastapi     | Shutting down Flet App Manager
+2025-10-11 22:33:56,654 | INFO     | root                 | 🛑 إيقاف النظام الطبي Tadawy
+2025-10-11 22:47:03,769 | INFO     | root                 | 🚀 بدء تشغيل النظام الطبي Tadawy
+2025-10-11 22:47:03,816 | INFO     | flet                 | Assets path configured: E:\full_tedawy_Proj -2025\assets
+2025-10-11 22:47:04,309 | INFO     | flet                 | Starting Flet web server on port 8750...
+2025-10-11 22:47:04,309 | INFO     | flet_web.fastapi     | Web renderer configured: WebRenderer.HTML
+2025-10-11 22:47:04,309 | INFO     | flet_web.fastapi     | Use color emoji: False
+2025-10-11 22:47:04,309 | INFO     | flet_web.fastapi     | Route URL strategy configured: path
+2025-10-11 22:47:04,358 | INFO     | flet_web.fastapi     | Starting up Flet App Manager
+2025-10-11 22:47:04,360 | INFO     | flet                 | App URL: http://0.0.0.0:8750
+2025-10-11 22:47:04,697 | INFO     | flet_web.fastapi     | Shutting down Flet App Manager
+2025-10-11 22:47:04,697 | INFO     | root                 | 🛑 إيقاف النظام الطبي Tadawy
+2025-10-11 23:21:20,489 | INFO     | root                 | 🚀 بدء تشغيل النظام الطبي Tadawy
+2025-10-11 23:21:20,925 | INFO     | flet                 | Assets path configured: E:\full_tedawy_Proj -2025\assets
+2025-10-11 23:21:21,441 | INFO     | flet                 | Starting Flet web server on port 8750...
+2025-10-11 23:21:21,442 | INFO     | flet_web.fastapi     | Web renderer configured: WebRenderer.HTML
+2025-10-11 23:21:21,442 | INFO     | flet_web.fastapi     | Use color emoji: False
+2025-10-11 23:21:21,443 | INFO     | flet_web.fastapi     | Route URL strategy configured: path
+2025-10-11 23:21:21,498 | INFO     | flet_web.fastapi     | Starting up Flet App Manager
+2025-10-11 23:21:21,498 | INFO     | flet                 | App URL: http://0.0.0.0:8750
+2025-10-11 23:21:21,835 | INFO     | flet_web.fastapi     | Shutting down Flet App Manager
+2025-10-11 23:21:21,837 | INFO     | root                 | 🛑 إيقاف النظام الطبي Tadawy

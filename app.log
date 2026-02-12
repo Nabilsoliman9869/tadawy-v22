@@ -1,0 +1,9 @@
+2025-10-11 21:23:51,599 | WARNING | root | ui_discharge loaded from: e:\full_tedawy_Proj -2025\ui_discharge.py
+2025-10-11 21:23:51,654 | INFO | flet | Assets path configured: E:\full_tedawy_Proj -2025\assets
+2025-10-11 21:23:52,343 | INFO | flet | Starting Flet web server on port 8750...
+2025-10-11 21:23:52,348 | INFO | flet_web.fastapi | Web renderer configured: WebRenderer.HTML
+2025-10-11 21:23:52,348 | INFO | flet_web.fastapi | Use color emoji: False
+2025-10-11 21:23:52,348 | INFO | flet_web.fastapi | Route URL strategy configured: path
+2025-10-11 21:23:52,486 | INFO | flet_web.fastapi | Starting up Flet App Manager
+2025-10-11 21:23:52,491 | INFO | flet | App URL: http://0.0.0.0:8750
+2025-10-11 21:23:52,873 | INFO | flet_web.fastapi | Shutting down Flet App Manager
